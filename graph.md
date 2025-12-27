@@ -4,7 +4,7 @@
 ```mermaid
 architecture-beta
     group frontend_tier["Frontend Tier"]
-        service vote["Vote Service - Flask :8080"]
+        service vote["Vote Service - GoLang :8080"]
         service result["Result Service - Node.js :8081"]
     end
 
