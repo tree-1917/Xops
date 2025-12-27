@@ -11,7 +11,7 @@ The voting application consists of the following components:
 ![Architecture Diagram](./arch-fcsnj.png)
 
 ### Frontend Services
-- **Vote Service** (`/vote`): Python Flask web application that provides the voting interface
+- **Vote Service** (`/vote`): Php Laravel web application that provides the voting interface
 - **Result Service** (`/result`): Node.js web application that displays real-time voting results
 
 ### Backend Services  
@@ -47,7 +47,7 @@ As a DevOps engineer, your task is to containerize this application and create t
 
 ### 1. Docker Files
 Create `Dockerfile` for each service:
-- `vote/Dockerfile` - for the Python Flask application
+- `vote/Dockerfile` - for the Php Laravel application
 - `result/Dockerfile` - for the Node.js application  
 - `worker/Dockerfile` - for the .NET worker application
 - `seed-data/Dockerfile` - for the data seeding utility
