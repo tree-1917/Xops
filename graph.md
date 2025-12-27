@@ -9,7 +9,7 @@ architecture-beta
     end
 
     group backend_tier["Backend Tier"]
-        service worker["Worker Service - .NET Processor"]
+        service worker["Worker Service - Java Spring Processor"]
         service redis["Redis Queue"]
         service db["PostgreSQL DB"]
     end

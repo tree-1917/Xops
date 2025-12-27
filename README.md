@@ -15,7 +15,7 @@ The voting application consists of the following components:
 - **Result Service** (`/result`): Node.js web application that displays real-time voting results
 
 ### Backend Services  
-- **Worker Service** (`/worker`): .NET worker application that processes votes from the queue
+- **Worker Service** (`/worker`): Java Spring worker application that processes votes from the queue
 - **Redis**: Message broker that queues votes for processing
 - **PostgreSQL**: Database that stores the final vote counts
 
